@@ -43,3 +43,59 @@ console.log(user.name);
 console.log(user.surname);
 console.log(user.age);
 console.log(this);
+
+let hero = {
+    power : "fly"
+}
+Object.prototype.saurabh = function() {
+    console.log(`saurabh prajapat`);
+}
+
+hero.saurabh();
+
+Array.prototype.heysaurabh = function() {
+    console.log('hello world');
+}
+
+// hero.heysaurabh();   
+
+// Inheritance 
+
+const uer = {
+    name: "sau",
+    email: "prajapatsaurabh@"
+}
+
+const teacher = {
+    makevideo: true
+}
+
+const teching_support = {
+    isAvailable: false
+}
+
+const TAsupport = {
+    makeAssignment: 'js',
+    fulltime: true,
+    __proto__: teching_support
+}
+
+teacher.__proto__ = uer;
+
+// Modern syntax
+Object.setPrototypeOf(teching_support,teacher);
+
+
+let anotherusername = "chaiaurcode    ";
+String.prototype.trueLength = function() {
+    // console.log(`${this.name}`);
+    console.log(`${this}`);
+    console.log(`True lenght is : ${this.trim().length}`);
+}
+
+
+anotherusername.trueLength();
+"saurabh".trueLength();
+"prjapat".trueLength();
+
+
